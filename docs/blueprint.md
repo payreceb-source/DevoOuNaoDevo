@@ -1,4 +1,4 @@
-# **App Name**: Resolva Já!
+# **App Name**: Devo Não Devo!
 
 ## Core Features:
 
